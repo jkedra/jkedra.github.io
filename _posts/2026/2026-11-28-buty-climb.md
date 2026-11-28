@@ -10,6 +10,7 @@ language: pl
 
 jquery: true
 jss: [wikipize]
+css: [img]
 ---
 
 Długo nie przywiązywałem wagi do doboru obuwia – przeważnie kupowałem za duże
@@ -72,6 +73,8 @@ Buty do wspinaczki lodowej i mikstowej muszą mieć sztywną podeszwę pod raki
 automatyczne, stabilnie trzymać piętę i zostawiać nieco powietrza przed palcami,
 nie miażdżąc przy tym stopy. Buty skiturowe wrzucam do tej samej kategorii –
 zasady doboru są identyczne.
+
+![zabawny tekst z Klemensiewicza <>]({{"/img/klemensiewicz_buty_1.png" | absolute_url}})
 
 Eksperymenty są tu wyjątkowo bolesne dla budżetu, dlatego reguła numer jeden
 brzmi: **poznaj swoje stopy, zanim kupisz coś przez internet lub z drugiej
