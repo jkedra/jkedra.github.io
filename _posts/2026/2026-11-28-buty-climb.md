@@ -41,7 +41,7 @@ Wnioski:
   jeszcze nie kupiłem za ciasnych butów wspinaczkowych). Twarde buty dopasowują
   się pod wpływem ciepła stopy.
 * Na dłuższe wspinanie warto zabrać drugą, luźniejszą parę – po całym dniu
-  katowania stóp rozbite kłapcie bywają jedynym ratunkiem.
+  w butach wspinaczkowych rozbite kłapcie są błogosławieństwem.
 
 ### Podejściówki
 
@@ -85,10 +85,10 @@ zostawić niedobrany but).
 #### Za duże (Scarpa Mont Blanc)
 
 Przy pierwszej przymiarce posłuchałem sprzedawcy: _"weź większe, bo podczas
-wspinaczki skatujesz sobie palce"_. Normalnie noszę 42.5 (chodzę w 42–43),
+wspinaczki poobijasz sobie palce"_. Normalnie noszę 42.5 (chodzę w 42–43),
 ale wziąłem Scarpa Mont Blanc w rozmiarze 44 – z dużym luzem z przodu i z tyłu.
 
-Już po pierwszej krótkiej wycieczce po śniegu okazało się, że buty katują stopy.
+Już pierwsza mała zimowa wycieczka była dla stóp drogą przez mękę.
 W przeciwieństwie do butów skałkowych, w zimowych zapas przed palcami nie
 przeszkadza, ale jakikolwiek luz w okolicy pięty i kostki oznacza otarcia. Mam
 wąską piętę, a Mont Blanc mają szeroki obwód cholewki – nie dało się ich
