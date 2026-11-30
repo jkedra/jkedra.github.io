@@ -126,17 +126,17 @@ mają w zestawie dodatkowe, dopinane języki. Po ich dołożeniu obwód buta sta
 komfortowy, a przy okazji przybyło trochę izolacji.
 
 * **Ciepłota:** Średnia – zazwyczaj marzną mi stopy na stanowisku.
-* **Chodzenie:** Ciężkie i ciepłe na podejściach - zwykle zmieniam na lekkie buty.
+* **Chodzenie:** Ciężkie i ciepłe na podejściach – zwykle zmieniam na lekkie buty.
 * **Jakość:** Wygodne i nieprawdopodobnie pancerne buciska.
 
-Nepale Evo mają kilku braci - starszy Nepal Extreme jest wyraźnie tańszy i jest
-ciekawą alternatywą jeżeli membrana nie jest aż tak dla ciebie ważna.
-Młodszy, słabiej zbudowany i lżejszy braciak to Nepal Cube - niby tylko troszkę
-lżejszy ale nie mogłem uwierzyć, jak odbierałem paczkę - te buty są wyraźnie
-lżejsze. Bardziej wypasiona opcja to G-Summit, nowoczesny lekki ciepły but
-z system BOA i wyjmowanym botkiem.
+Nepale Evo mają kilku braci – starszy Nepal Extreme jest wyraźnie tańszy i jest
+ciekawą alternatywą, jeżeli membrana nie jest aż tak dla ciebie ważna.
+Młodszy, słabiej zbudowany i lżejszy braciak to Nepal Cube – niby tylko troszkę
+lżejszy, ale nie mogłem uwierzyć, jak odbierałem paczkę – te buty są wyraźnie
+lżejsze. Bardziej wypasiona opcja to G-Summit – nowoczesny, lekki i ciepły but
+z systemem BOA i wyjmowanym botkiem.
 
-Na temat tego (Evo) zrobię kiedyś oddzielny artykuł bo po 8 wspólnych latach
+Na temat tego modelu (Evo) zrobię kiedyś oddzielny artykuł, bo po 8 wspólnych latach
 zdążyłem się już z nim zaprzyjaźnić.
 
 ### Stopy nieidealne
@@ -147,6 +147,11 @@ w długości stóp (1 cm), a przez płaskostopie buty i łyżwy nie stoją prost
 do lodu. Temat rozwinął się przy doborze butów narciarskich, gdzie musiałem
 zwrócić uwagę na takie subtelności. I tak w wieku 44 lat zaprzyjaźniłem się
 z [podologiem](w:Podologia) i zacząłem regularnie stosować wkładki do butów.
+
+Okazało się, że przez lata szukałem idealnego buta metodą prób i błędów,
+podczas gdy kluczem było poznanie własnej anatomii. Nawet najlepszy i najdroższy
+model nie pomoże, jeśli ignorujemy to, jak zbudowane są nasze stopy – czasem
+zamiast kolejnej wymiany rozmiaru w sklepie lepiej zacząć od dobrych wkładek.
 
 
 [1]: https://www.ukclimbing.com/forums/gear/la_sportiva_nepal_evo_gtx_size_question-438191
